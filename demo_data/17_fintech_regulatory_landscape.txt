@@ -1,0 +1,28 @@
+FinTech Regulatory Landscape - Compliance Framework Overview
+
+The financial technology sector operates at the intersection of innovation and regulation, requiring companies to navigate a complex web of licensing requirements, data protection mandates, anti-money laundering obligations, and consumer protection standards across multiple jurisdictions.
+
+Payment Services Regulation
+Payment service providers must obtain appropriate licenses in each jurisdiction where they operate. In the European Union, the Payment Services Directive 2 (PSD2) established the framework for open banking by requiring banks to provide third-party providers with access to customer account data through secure APIs. Strong customer authentication (SCA) mandates multi-factor verification for electronic payments exceeding 30 euros.
+
+In the United States, money transmission licenses must be obtained state by state, with each state imposing different bonding requirements, net worth minimums, and examination schedules. Federal oversight comes from FinCEN for anti-money laundering compliance and the CFPB for consumer protection. The patchwork of state and federal requirements creates significant compliance costs for payment startups.
+
+Anti-Money Laundering and Know Your Customer
+AML and KYC requirements apply to virtually all financial services companies. Customer due diligence (CDD) procedures must verify customer identity, assess risk profiles, and monitor transactions for suspicious activity. Enhanced due diligence (EDD) applies to politically exposed persons, high-risk jurisdictions, and complex ownership structures.
+
+Transaction monitoring systems must detect patterns indicative of money laundering, terrorist financing, and sanctions evasion. Machine learning models increasingly supplement rule-based systems for detecting sophisticated laundering techniques such as layering through multiple accounts, structuring transactions below reporting thresholds, and using cryptocurrency mixing services.
+
+Suspicious activity reports (SARs) must be filed with the relevant financial intelligence unit within prescribed timeframes. In the United States, FinCEN requires SARs to be filed within 30 days of detecting suspicious activity. Failure to maintain adequate AML programs or file required reports can result in civil penalties exceeding $1 million per violation and criminal prosecution of responsible individuals.
+
+Data Protection and Privacy
+Financial data is subject to both general data protection regulations and sector-specific requirements. GDPR in the European Union grants data subjects rights including access, rectification, erasure, and data portability. The right to erasure creates particular challenges for financial institutions that must retain transaction records for regulatory compliance periods of five to seven years.
+
+The California Consumer Privacy Act (CCPA) and its successor the CPRA impose similar requirements in the United States, with specific exemptions for data processed under the Gramm-Leach-Bliley Act. Cross-border data transfers require appropriate safeguards such as standard contractual clauses, binding corporate rules, or adequacy decisions.
+
+Cryptocurrency and Digital Asset Regulation
+The regulatory treatment of cryptocurrencies and digital assets varies dramatically across jurisdictions. The European Union's Markets in Crypto-Assets (MiCA) regulation provides a comprehensive framework for crypto-asset service providers, including licensing requirements, capital adequacy standards, and consumer protection rules.
+
+In the United States, the regulatory landscape remains fragmented between the SEC, which treats many tokens as securities, and the CFTC, which classifies Bitcoin and Ethereum as commodities. Stablecoin issuers face additional requirements around reserve composition, attestation, and redemption rights that are still being finalized through legislation.
+
+Embedded Finance and Banking-as-a-Service
+Banking-as-a-service (BaaS) platforms that enable non-bank companies to offer financial products through APIs must ensure that their partner banks maintain appropriate oversight of the end-customer relationship. Recent regulatory actions have highlighted the risks of inadequate third-party risk management in BaaS arrangements, leading to consent orders and program terminations.

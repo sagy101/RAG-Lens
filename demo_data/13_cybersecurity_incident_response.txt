@@ -1,0 +1,27 @@
+Cybersecurity Incident Response Playbook - Enterprise Framework
+
+Modern cybersecurity incident response requires a structured, repeatable process that minimizes damage, reduces recovery time, and preserves forensic evidence. This playbook outlines the six-phase approach adopted by leading security operations centers.
+
+Phase 1: Preparation
+The preparation phase establishes the foundation for effective incident response. Key activities include maintaining an up-to-date asset inventory, deploying endpoint detection and response (EDR) agents across all managed devices, and establishing baseline network traffic patterns. The security team must maintain pre-authorized access to critical systems, including domain controllers, firewalls, and cloud management consoles.
+
+Tabletop exercises should be conducted quarterly, simulating scenarios such as ransomware deployment, data exfiltration, supply chain compromise, and insider threat. Each exercise must involve representatives from IT operations, legal counsel, public relations, and executive leadership to ensure cross-functional readiness.
+
+Phase 2: Detection and Analysis
+Detection relies on multiple data sources including SIEM alerts, EDR telemetry, network flow analysis, and threat intelligence feeds. The SOC uses a tiered triage model where Tier 1 analysts perform initial alert validation, Tier 2 analysts conduct deeper investigation, and Tier 3 analysts handle advanced threat hunting and malware analysis.
+
+Key indicators of compromise include unusual outbound traffic patterns, unexpected privileged account usage, registry modifications to persistence mechanisms, and lateral movement signatures such as pass-the-hash or Kerberoasting activity. Machine learning models supplement rule-based detection by identifying anomalous behavior patterns that deviate from established baselines.
+
+Phase 3: Containment
+Containment strategies are classified as short-term and long-term. Short-term containment isolates affected systems from the network using firewall rules or network segmentation changes while preserving volatile evidence in memory. Long-term containment involves applying temporary fixes, rotating compromised credentials, and establishing enhanced monitoring on affected network segments.
+
+The containment decision must balance the urgency of stopping the attack against the risk of alerting the adversary. In advanced persistent threat scenarios, premature containment can cause the attacker to destroy evidence or activate backup access mechanisms.
+
+Phase 4: Eradication
+Eradication removes all traces of the attacker's presence from the environment. This includes identifying and removing malware, closing vulnerability exploits, eliminating unauthorized accounts, and patching the initial attack vector. Thorough eradication requires a complete understanding of the attack timeline and all systems touched by the adversary.
+
+Phase 5: Recovery
+Recovery restores affected systems to normal operations through a phased approach. Systems are rebuilt from known-good images, restored from verified backups, and gradually reconnected to the production network under enhanced monitoring. The recovery phase includes validation testing to confirm that business functions operate correctly and that no residual compromise indicators remain.
+
+Phase 6: Lessons Learned
+The post-incident review documents the complete timeline, identifies gaps in detection and response capabilities, and produces actionable recommendations for improving the security posture. Metrics captured include mean time to detect (MTTD), mean time to respond (MTTR), and total business impact measured in downtime hours and financial loss.

@@ -1,0 +1,34 @@
+Natural Language Processing - Transformer Architecture Deep Dive
+
+The transformer architecture, introduced in the landmark "Attention Is All You Need" paper, has fundamentally reshaped natural language processing and now dominates tasks ranging from machine translation to code generation. Understanding its components is essential for practitioners building modern NLP systems.
+
+Self-Attention Mechanism
+The core innovation of transformers is the self-attention mechanism, which allows each token in a sequence to attend to every other token regardless of distance. For each input token, the model computes three vectors: query (Q), key (K), and value (V) through learned linear projections. The attention score between any two tokens is computed as the dot product of the query of one token with the key of another, scaled by the square root of the key dimension.
+
+Multi-head attention runs multiple attention computations in parallel, each with different learned projections. This allows the model to simultaneously attend to information from different representation subspaces at different positions. A typical large language model uses 32 to 128 attention heads distributed across 32 to 96 transformer layers.
+
+The computational cost of self-attention scales quadratically with sequence length, which limits the context window of standard transformers. Various approaches address this limitation including sparse attention patterns (Longformer, BigBird), linear attention approximations (Performer, Random Feature Attention), and sliding window attention with global tokens.
+
+Positional Encoding
+Since self-attention is permutation-invariant, positional information must be explicitly injected into the model. The original transformer used fixed sinusoidal positional encodings, but modern models predominantly use learned positional embeddings or rotary positional embeddings (RoPE). RoPE encodes position through rotation matrices applied to the query and key vectors, enabling the model to generalize to sequence lengths longer than those seen during training.
+
+Relative positional encodings, used in models like T5 and ALiBi, encode the distance between tokens rather than absolute positions. This approach offers better length generalization and is computationally efficient because the bias values can be precomputed and shared across all attention heads.
+
+Decoder-Only vs Encoder-Decoder
+Modern large language models primarily use the decoder-only architecture, where the model generates tokens autoregressively using causal (left-to-right) attention masking. This architecture simplifies training because the same model handles both understanding and generation tasks through next-token prediction.
+
+Encoder-decoder models like T5 and BART use bidirectional attention in the encoder and causal attention in the decoder, connected through cross-attention layers. This architecture excels at sequence-to-sequence tasks like translation, summarization, and question answering where the full input is available before generation begins.
+
+Training and Scaling
+Large language models are trained on trillions of tokens using the next-token prediction objective. The training corpus typically includes web text, books, code, scientific papers, and curated datasets. Data quality and diversity are at least as important as dataset size for downstream performance.
+
+Scaling laws established by Kaplan et al. and Chinchilla show that model performance improves predictably with increases in model size, dataset size, and compute budget. The Chinchilla optimal ratio suggests training tokens should scale proportionally with parameter count, roughly 20 tokens per parameter for compute-optimal training.
+
+Instruction tuning, reinforcement learning from human feedback (RLHF), and direct preference optimization (DPO) align pretrained models with human intentions. These post-training steps dramatically improve the usefulness and safety of language models for interactive applications while using orders of magnitude less compute than pretraining.
+
+Inference Optimization
+Key-value caching stores the key and value tensors from previous tokens to avoid redundant computation during autoregressive generation. This reduces the computational cost per generated token from quadratic to linear in the sequence length. Memory-efficient implementations use paged attention (vLLM) to manage the KV cache memory dynamically.
+
+Quantization reduces model weights from 16-bit floating point to 8-bit or 4-bit integers, reducing memory requirements by 2x to 4x with minimal quality degradation. GPTQ, AWQ, and GGUF are popular quantization formats that enable running models with tens of billions of parameters on consumer GPUs.
+
+Speculative decoding uses a small draft model to generate candidate token sequences that are then verified in parallel by the full model. This technique can achieve 2x to 3x speedups for autoregressive generation because the verification step processes multiple tokens simultaneously.

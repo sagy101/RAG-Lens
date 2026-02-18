@@ -1,0 +1,20 @@
+Quantum Computing Primer - Enterprise Applications
+
+Quantum computing leverages quantum mechanical phenomena such as superposition and entanglement to perform computations that are intractable for classical computers. While general-purpose quantum advantage remains years away, near-term noisy intermediate-scale quantum (NISQ) devices are already showing promise in specific domains.
+
+Qubit Technologies
+The three leading qubit modalities are superconducting circuits, trapped ions, and photonic systems. Superconducting qubits, used by IBM and Google, operate at millikelvin temperatures and offer fast gate speeds of 10 to 100 nanoseconds. Trapped ion qubits, championed by IonQ and Quantinuum, provide higher fidelity gates and longer coherence times but with slower gate speeds around 1 to 100 microseconds. Photonic qubits excel at networking and communication but face challenges in deterministic two-qubit gates.
+
+Error correction remains the central challenge. Current NISQ devices have error rates between 0.1 and 1 percent per gate, far above the threshold needed for fault-tolerant computation. Surface codes and other topological error correction schemes require roughly 1,000 physical qubits per logical qubit, meaning a useful fault-tolerant quantum computer may need millions of physical qubits.
+
+Enterprise Use Cases
+Optimization problems in logistics, finance, and supply chain management are the most immediate enterprise applications. Variational quantum eigensolver (VQE) algorithms can approximate solutions to combinatorial optimization problems that scale exponentially on classical hardware. Portfolio optimization, vehicle routing, and network design are active research areas with several proof-of-concept demonstrations.
+
+Drug discovery and materials science represent another high-value domain. Quantum simulation of molecular interactions could dramatically accelerate the identification of drug candidates and novel materials. Pharmaceutical companies are already partnering with quantum hardware vendors to model molecular binding sites and protein folding dynamics.
+
+Cryptographic implications are perhaps the most consequential long-term impact. Shor's algorithm, when run on a sufficiently large fault-tolerant quantum computer, can break RSA and elliptic curve cryptography. Organizations should begin transitioning to post-quantum cryptographic standards published by NIST, including CRYSTALS-Kyber for key encapsulation and CRYSTALS-Dilithium for digital signatures.
+
+Quantum Machine Learning
+Quantum machine learning (QML) explores whether quantum circuits can provide advantages for training or inference in machine learning models. Quantum kernel methods, quantum neural networks, and quantum feature maps are active research areas. Early results suggest potential speedups for specific problem structures, but general quantum advantage for machine learning has not been established.
+
+Hybrid classical-quantum approaches are the most practical near-term strategy. In these architectures, a classical computer handles data preprocessing and optimization loops while a quantum processor evaluates quantum circuits that encode the problem structure. This approach minimizes the number of quantum operations required and can tolerate the noise levels of current NISQ devices.

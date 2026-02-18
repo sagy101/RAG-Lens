@@ -1,0 +1,21 @@
+Renewable Energy Storage Technologies - Comparative Analysis
+
+Energy storage is the critical enabler for high-penetration renewable grids. As solar and wind generation exceed 40 percent of total capacity, storage systems must provide multiple services including peak shifting, frequency regulation, voltage support, and black start capability.
+
+Lithium-Ion Battery Systems
+Lithium-ion batteries dominate the current grid storage market with over 90 percent of new installations. The two primary chemistries are nickel manganese cobalt (NMC) for high energy density applications and lithium iron phosphate (LFP) for long-cycle-life stationary storage. LFP systems offer 4,000 to 6,000 charge cycles at 80 percent depth of discharge compared to 2,000 to 3,000 cycles for NMC, making them the preferred choice for daily cycling applications.
+
+The levelized cost of storage for lithium-ion systems has dropped below $150 per megawatt-hour for four-hour duration systems, down from over $1,000 per megawatt-hour a decade ago. However, lithium-ion faces limitations in long-duration storage (beyond 8 hours) where the cost scales linearly with duration because both power and energy components must increase proportionally.
+
+Flow Battery Systems
+Vanadium redox flow batteries (VRFB) decouple power and energy ratings, making them cost-effective for longer duration storage of 8 to 12 hours. The electrolyte is stored in external tanks, so increasing storage duration only requires larger tanks and more electrolyte, not additional cell stacks. VRFBs offer virtually unlimited cycle life with no capacity degradation, as the active material is dissolved in the electrolyte rather than deposited on electrode surfaces.
+
+Iron-air batteries represent an emerging long-duration technology that uses abundant and inexpensive raw materials. Form Energy's iron-air system targets 100-hour storage duration at a cost below $20 per kilowatt-hour of storage capacity, which would make multi-day storage economically viable for the first time.
+
+Compressed Air and Gravitational Storage
+Compressed air energy storage (CAES) stores energy by compressing air into underground caverns during periods of excess generation and releasing it through expansion turbines during peak demand. Advanced adiabatic CAES systems capture and store the heat of compression, achieving round-trip efficiencies of 65 to 70 percent compared to 42 percent for conventional diabatic CAES.
+
+Gravitational energy storage systems lift heavy masses during charging and lower them to generate electricity during discharge. These systems can use existing mine shafts, purpose-built towers, or rail cars on inclined tracks. While round-trip efficiency is moderate at 80 to 85 percent, the systems offer extremely long lifetimes of 30 to 50 years with minimal degradation.
+
+Green Hydrogen
+Electrolytic hydrogen produced from renewable electricity offers seasonal-scale energy storage capability. Proton exchange membrane (PEM) electrolyzers achieve conversion efficiency of 60 to 70 percent from electricity to hydrogen, and fuel cells or hydrogen turbines convert back to electricity at 40 to 60 percent efficiency, giving a round-trip efficiency of 25 to 40 percent. Despite the low efficiency, hydrogen storage is uniquely suited to storing weeks or months of energy for seasonal balancing.

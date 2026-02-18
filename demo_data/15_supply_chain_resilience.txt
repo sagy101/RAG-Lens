@@ -1,0 +1,23 @@
+Supply Chain Resilience Framework - Strategic Planning Guide
+
+Global supply chains face unprecedented disruption risks from geopolitical tensions, climate events, pandemics, and cyberattacks. Building resilience requires a systematic approach that balances efficiency with redundancy across sourcing, manufacturing, logistics, and inventory management.
+
+Risk Assessment and Mapping
+The first step in building supply chain resilience is creating a comprehensive map of all tier-1, tier-2, and tier-3 suppliers, including their geographic locations, financial health, and single points of failure. Many organizations discovered during recent disruptions that they had unknown dependencies on sole-source suppliers buried deep in their supply networks.
+
+Risk scoring should incorporate multiple dimensions including geographic concentration risk, supplier financial stability, lead time variability, transportation route vulnerability, and regulatory compliance exposure. Each risk dimension should be weighted according to the organization's specific industry context and risk tolerance.
+
+Diversification Strategies
+Dual-sourcing and multi-sourcing reduce dependency on any single supplier but increase procurement complexity and may sacrifice volume discounts. The optimal sourcing strategy depends on component criticality, market availability, and switching costs. Critical components with limited suppliers may require strategic inventory buffers, long-term contracts with capacity reservations, or investment in alternative technology development.
+
+Geographic diversification spreads manufacturing across multiple regions to reduce exposure to localized disruptions. The China-plus-one strategy adopted by many manufacturers involves maintaining Chinese production while establishing secondary capacity in Vietnam, India, Mexico, or Eastern Europe. Nearshoring and reshoring bring production closer to end markets, reducing transportation lead times and exposure to geopolitical risks.
+
+Digital Supply Chain Visibility
+Real-time visibility across the supply chain enables faster detection and response to disruptions. IoT sensors on shipments provide continuous location and condition monitoring. Blockchain-based systems create tamper-proof records of provenance and chain of custody. AI-powered analytics predict disruptions before they occur by monitoring signals such as weather patterns, port congestion, supplier financial indicators, and social media sentiment.
+
+Digital twins of the supply chain enable simulation and scenario planning. Organizations can model the impact of potential disruptions and evaluate the effectiveness of different mitigation strategies before committing resources. These simulations typically incorporate Monte Carlo methods to account for uncertainty in demand forecasts, lead times, and disruption probabilities.
+
+Inventory Optimization
+Strategic inventory buffers protect against supply disruptions but tie up working capital and warehouse space. The optimal buffer level depends on the cost of stockout versus the cost of holding inventory, the variability of demand and supply, and the lead time for replenishment. Safety stock calculations should incorporate disruption scenarios in addition to normal demand variability.
+
+Postponement strategies delay final product configuration until customer orders are received, allowing a smaller set of semi-finished goods to serve a wider range of final products. This approach is particularly effective in industries with high product variety and uncertain demand patterns, such as consumer electronics and fashion apparel.

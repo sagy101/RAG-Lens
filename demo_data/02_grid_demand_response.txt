@@ -1,0 +1,5 @@
+Demand response is a grid-stability strategy that shifts electricity consumption away from peak hours. Utilities signal price spikes or request load reductions; consumers and industrial operators respond by deferring flexible usage. Common mechanisms include time-of-use pricing, critical peak pricing, and automated control of HVAC or industrial chillers.
+
+During peak load, demand response reduces the need for fast-ramping gas peaker plants and helps avoid voltage instability. Large facilities participate through aggregated programs, temporarily curtailing non-critical processes, charging storage batteries earlier in the day, or pre-cooling buildings.
+
+Because demand response is dispatchable in minutes, grid operators treat it like a virtual power plant. It can be layered with renewable forecasting: when solar output dips in late afternoon, demand response events can flatten the ramp and maintain frequency stability. The result is improved reliability, lower wholesale prices, and deferred infrastructure upgrades.

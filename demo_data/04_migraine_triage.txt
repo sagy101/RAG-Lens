@@ -1,0 +1,5 @@
+Acute migraine triage begins with rapid assessment of secondary headache risk. Clinicians screen for red flags using the SNOOP mnemonic (systemic symptoms, neurologic deficits, onset sudden, older age, prior headache change). A focused neurologic exam and vital signs follow.
+
+If red flags are absent, triage focuses on symptom control: hydration, dark environment, and first-line analgesics (NSAIDs, acetaminophen). Antiemetics address nausea and help oral medication absorption. For severe or refractory attacks, triptans or IV therapies may be indicated, with attention to contraindications.
+
+Documentation should capture aura status, headache duration, and response to prior treatments. Patients are advised on return precautions and follow-up if new neurologic symptoms develop.

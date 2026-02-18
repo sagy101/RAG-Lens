@@ -1,0 +1,51 @@
+RAG Knowledge Pack - Multi-domain Corpus
+
+SECTION 1: Urban resilience
+Cities prepare for shocks by combining risk mapping, public warning systems, and resilient infrastructure. A typical plan starts with hazard assessments, then maps vulnerable populations and critical services. Resilience teams run tabletop exercises to simulate floods, heat waves, and power outages so agencies can coordinate before a crisis.
+
+Modern resilience programs emphasize layered redundancy. A city might invest in microgrids for hospitals, deploy mobile cooling centers during extreme heat, and harden transit hubs with flood gates. By staging supplies near vulnerable districts, response times improve even when roads are blocked.
+
+SECTION 2: Supply chain operations
+Supply chains balance cost, speed, and risk. Planners maintain safety stock for volatile items, but too much inventory raises carrying costs. A common tactic is segmented inventory, where high-variance items get more buffer and stable items get leaner replenishment cycles.
+
+When disruptions occur, managers re-route shipments, substitute components, or temporarily adjust product designs. Digital control towers use real-time tracking to flag delays early. Dual sourcing and nearshoring reduce exposure to single points of failure.
+
+SECTION 3: Aerospace systems
+Small satellites rely on strict mass budgets and power constraints. Engineers choose low-power payloads, high-efficiency solar panels, and onboard compression to maximize data throughput. Attitude control systems use reaction wheels, magnetorquers, and sun sensors to keep instruments aligned.
+
+Mission operations teams schedule downlinks based on ground station availability and expected orbital passes. Because small satellites can experience thermal swings, thermal coatings and heaters protect sensitive electronics.
+
+SECTION 4: Clinical decision support
+Clinical decision support tools surface evidence at the point of care. These systems prioritize concise guidance, medication checks, and contraindication alerts. Excessive alerting causes fatigue, so many hospitals tune thresholds and allow clinician feedback to refine alert logic.
+
+Effective decision support combines guideline pathways with patient-specific context. For example, triage rules can use vital signs, lab results, and medication history to recommend escalation or discharge planning. Documentation captures the rationale for future audit and learning.
+
+SECTION 5: Renewable energy planning
+Grid planners integrate wind and solar by pairing them with storage, demand response, and flexible generation. Battery storage smooths short-term volatility, while long-duration storage and gas peakers handle seasonal gaps. Transmission upgrades reduce congestion and allow renewable power to flow across regions.
+
+Forecast accuracy is critical. Operators blend numerical weather prediction with historical performance to schedule reserves. Market signals encourage dispatchable capacity to remain available during low renewable output.
+
+SECTION 6: Cybersecurity operations
+Security operations centers track indicators of compromise across endpoints, networks, and cloud services. Analysts correlate signals, filter false positives, and triage incidents based on business impact. High-confidence alerts trigger containment actions like isolation of hosts or credential resets.
+
+Zero trust programs reduce lateral movement by enforcing least privilege and continuous authentication. Incident response playbooks define steps for detection, containment, eradication, and recovery. Post-incident reviews capture lessons learned.
+
+SECTION 7: Robotics and automation
+Robotic systems combine perception, planning, and control. A warehouse robot uses lidar and cameras to build a map, then plans collision-free routes. Task scheduling assigns jobs based on travel distance, battery level, and priority queues.
+
+Human-robot collaboration relies on clear handoff protocols and safety zones. Many robots include emergency stop features, redundant sensors, and speed limits when operating near people.
+
+SECTION 8: Financial risk management
+Risk teams monitor exposure across credit, market, and operational categories. Stress tests simulate adverse scenarios, such as recession or interest rate shocks. Institutions compare stress outcomes to capital buffers to ensure solvency under extreme conditions.
+
+Diversification reduces concentration risk. Hedging strategies use derivatives to offset rate changes or commodity swings. Governance frameworks define risk appetite, escalation rules, and model validation requirements.
+
+SECTION 9: Product management
+Product managers align roadmap priorities with customer outcomes. Discovery research includes interviews, usage analytics, and prototype testing. Opportunities are ranked by impact, effort, and strategic fit.
+
+Successful roadmaps balance short-term wins with long-term platform investments. Clear success metrics, such as activation rate or retention, keep teams aligned. Cross-functional collaboration ensures engineering, design, and marketing move together.
+
+SECTION 10: Education and learning science
+Learning science highlights spaced repetition and retrieval practice as key to long-term retention. Instructional design often combines short lessons with frequent quizzes and immediate feedback. Adaptive systems personalize difficulty based on learner performance.
+
+Effective programs measure mastery through formative assessment, not just final exams. Feedback loops and reflection activities help learners connect new knowledge to prior understanding. Communities of practice provide social reinforcement and accountability.

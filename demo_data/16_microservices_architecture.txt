@@ -1,0 +1,27 @@
+Microservices Architecture Patterns - Design and Operations Guide
+
+Microservices architecture decomposes applications into small, independently deployable services that communicate through well-defined APIs. Each service owns its data, runs in its own process, and can be developed, deployed, and scaled independently by a small team.
+
+Service Decomposition
+Effective service boundaries align with business domain boundaries identified through domain-driven design (DDD). Bounded contexts define the scope of each service, ensuring high cohesion within services and loose coupling between them. Common decomposition strategies include decomposing by business capability (payments, inventory, shipping) or by subdomain (core domain, supporting domain, generic domain).
+
+The strangler fig pattern is the preferred approach for migrating monolithic applications to microservices. New functionality is built as microservices while existing functionality is gradually extracted from the monolith. A facade layer routes requests to either the monolith or the new microservices based on the feature being accessed.
+
+Inter-Service Communication
+Synchronous communication via REST or gRPC is suitable for request-response interactions where the caller needs an immediate result. gRPC offers better performance through binary serialization with Protocol Buffers and supports streaming, making it preferred for internal service-to-service communication. REST remains the standard for external-facing APIs due to its simplicity and broad tooling support.
+
+Asynchronous communication via message brokers (Kafka, RabbitMQ, NATS) is essential for event-driven architectures where services need to react to state changes without tight coupling. Event sourcing captures all changes to application state as a sequence of events, enabling audit trails, temporal queries, and event replay for debugging or rebuilding state.
+
+The saga pattern coordinates distributed transactions across multiple services without requiring two-phase commit. Each service executes its local transaction and publishes an event. If any step fails, compensating transactions are executed to undo the preceding steps. Choreography-based sagas use events to coordinate, while orchestration-based sagas use a central coordinator.
+
+Data Management
+Each microservice owns its database, enforcing data isolation and enabling independent schema evolution. This means that joins across service boundaries must be performed at the application level through API composition. The CQRS (Command Query Responsibility Segregation) pattern separates read and write models, allowing read-optimized views that aggregate data from multiple services.
+
+Database per service creates challenges for maintaining data consistency. Eventual consistency is the norm in microservices architectures, and the system must be designed to handle temporary inconsistencies gracefully. Techniques include idempotent message processing, deduplication, and conflict resolution strategies.
+
+Observability and Operations
+Distributed tracing with OpenTelemetry propagates correlation IDs across service boundaries, enabling end-to-end request tracking through the entire call chain. Structured logging with consistent field naming across services enables powerful log aggregation and analysis. Metrics collection covers the four golden signals: latency, traffic, errors, and saturation.
+
+Service mesh technologies like Istio and Linkerd provide infrastructure-level capabilities including mutual TLS, traffic management, circuit breaking, and retry policies without requiring changes to application code. The service mesh sidecar proxy intercepts all network traffic and applies policies configured through the mesh control plane.
+
+Circuit breakers prevent cascading failures by monitoring the error rate of downstream calls and opening the circuit when failures exceed a threshold. When open, the circuit breaker returns a fallback response immediately rather than waiting for the downstream service to time out. After a configurable cooldown period, the circuit breaker allows a limited number of test requests through to determine if the downstream service has recovered.

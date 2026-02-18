@@ -1,0 +1,16 @@
+Healthcare Strategy Brief - Care Delivery Innovation
+
+SECTION 1: Access and triage
+Health systems expand access through virtual-first triage and community clinics. Digital intake tools capture symptoms, history, and social determinants before routing to appropriate care. This reduces emergency department burden.
+
+SECTION 2: Remote monitoring
+Chronic disease programs deploy connected devices for glucose, blood pressure, and weight tracking. Alerts flag deteriorating trends, prompting outreach before acute events. Data dashboards support nurse care managers.
+
+SECTION 3: Care coordination
+Multidisciplinary teams align care plans across primary care, specialists, and social services. Shared care plans include medication lists, goals, and follow-up schedules. Care coordinators track gaps and ensure appointments are completed.
+
+SECTION 4: Payment models
+Value-based contracts reward reduced readmissions and improved outcomes. Providers invest in analytics to identify high-risk cohorts and measure program effectiveness. Transparent cost reporting improves negotiation with payers.
+
+SECTION 5: Patient experience
+Experience improvements focus on scheduling, transparency, and communication. Text-based reminders reduce no-shows, while after-visit summaries help patients understand next steps.

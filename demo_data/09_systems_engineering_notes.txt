@@ -1,0 +1,16 @@
+Systems Engineering Notes - Design Review Prep
+
+SECTION 1: Requirements and scope
+A good requirements set is specific, testable, and prioritized. Engineers translate stakeholder goals into functional requirements and non-functional constraints. Traceability matrices ensure every requirement maps to a test case.
+
+SECTION 2: Architecture tradeoffs
+Architects balance performance, reliability, and cost. Redundancy increases reliability but adds weight and power usage. Modular architectures improve maintainability but require well-defined interfaces and versioning strategies.
+
+SECTION 3: Verification strategy
+Verification plans define test levels: unit, subsystem, integration, and system acceptance. Environmental tests simulate vibration, thermal cycles, and electromagnetic interference. Field trials validate real-world behavior.
+
+SECTION 4: Risk management
+Risk registers track probability, impact, and mitigation owners. Mitigations include design margin, supplier qualification, and alternate component sourcing. High-impact risks get quarterly reviews and contingency plans.
+
+SECTION 5: Documentation and handoff
+Design reviews require clear artifacts: block diagrams, interface control documents, and failure mode analysis. Handoff packages include maintenance procedures and calibration steps.
