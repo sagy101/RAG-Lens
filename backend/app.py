@@ -37,7 +37,19 @@ from reranker import rerank_scores
 logger = logging.getLogger("rag-lens")
 logging.basicConfig(level=logging.INFO)
 
+
+class _SuppressExternalPolling(logging.Filter):
+    """Drop uvicorn access-log lines for paths our app doesn't serve."""
+    def filter(self, record: logging.LogRecord) -> bool:
+        return "/api/runs/" not in record.getMessage()
+
+
 app = FastAPI(title="RAG Lens API")
+
+
+@app.on_event("startup")
+async def _apply_log_filters():
+    logging.getLogger("uvicorn.access").addFilter(_SuppressExternalPolling())
 
 app.add_middleware(
     CORSMiddleware,
